@@ -1,2 +1,7 @@
-
-/* Your CSS Code here. */
+.holder {
+  width: 200px;
+  height: 200px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+}
